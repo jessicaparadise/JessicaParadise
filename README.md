@@ -44,7 +44,7 @@ AI:            Amazon Bedrock (Claude)
 IaC & CI/CD:   Terraform · CloudFormation · GitHub Actions · Docker
 Languages:     Python · Java · JavaScript · C++
 Edge:          ESP32 · INMP441 · KiCad · Arduino
-Observability: CloudWatch · Grafana
+Observability: CloudWatch
 Full-stack:    React · Node.js · Express      (when a project needs it)
 ```
 
